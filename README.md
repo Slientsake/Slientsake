@@ -65,14 +65,14 @@ Hi, I'm **Slientsake** 👋
 **🆕 最新文章**（每日自动同步自博客 [RSS](https://slientsake.github.io/atom.xml)）
 
 <!-- BLOG-POST-LIST:START -->
+- [DeepInfer：日跑 155 万亿 token 的推理框架开源了哪一半](https://slientsake.github.io/2026/12/23/deepinfer-inference-framework-anatomy/) <sub>2026-12-23</sub>
+- [JEPA 全景拆解：LeCun 的世界模型路线，如何用 SIGReg 拆掉防坍缩启发式](https://slientsake.github.io/2026/12/22/jepa-world-model-evolution/) <sub>2026-12-22</sub>
+- [DeepSeek Harness 架构拆解：一切皆插件，没有特权内核的 Agent 框架](https://slientsake.github.io/2026/12/22/deepseek-harness-plugin-architecture/) <sub>2026-12-22</sub>
 - [大模型工程师能力地图与学习路线（2026 版）](https://slientsake.github.io/2026/12/18/llm-engineer-roadmap-2026/) <sub>2026-12-18</sub>
 - [2026 年大模型技术年度盘点：从模型竞赛到系统竞赛](https://slientsake.github.io/2026/12/17/llm-2026-year-review/) <sub>2026-12-17</sub>
 - [Agent 评测：如何证明你的 Harness 真的变好了](https://slientsake.github.io/2026/12/15/agent-evals/) <sub>2026-12-15</sub>
 - [Subagent 与多 Agent 编排：拆上下文，而不是堆模型](https://slientsake.github.io/2026/12/14/subagent-orchestration/) <sub>2026-12-14</sub>
 - [MCP 协议：给 Agent 装上标准化的手和脚](https://slientsake.github.io/2026/12/13/mcp-protocol/) <sub>2026-12-13</sub>
-- [工具设计：把 JSON Schema 写成模型会用好的说明书](https://slientsake.github.io/2026/12/12/tool-design/) <sub>2026-12-12</sub>
-- [上下文工程：让长任务里的 Agent 不失忆](https://slientsake.github.io/2026/12/11/context-engineering/) <sub>2026-12-11</sub>
-- [Agent 执行循环：从 ReAct 到原生 Tool Calling](https://slientsake.github.io/2026/12/10/agent-loop/) <sub>2026-12-10</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
